@@ -1,0 +1,43 @@
+data:
+  mode: nse_pit
+  start_date: '2015-01-01'
+  oos_start: '2024-01-01'
+  trading_days_per_year: 252
+  risk_free_annual: 0.06
+  min_valid_constituent_pct: 0.5
+signals:
+  ewma_lambda: 0.94
+  breadth_dma_window: 100
+  breadth_smooth_span: 10
+  amihud_smooth_window: 5
+  ar_window: 25
+  ar_top_k_pcs: 3
+  zscore_window: 252
+  zscore_min_periods: 60
+  kalman_discount: 0.985
+  kalman_obs_ewma: 0.05
+fragility_momentum_scaler:
+  target_mom_down_vol: 0.14
+  breadth_stress_level: 0.45
+  amihud_stress_z: 0.5
+  ar_capitulation_z: 1.5
+  w_min_equity: 0.35
+  drift_buffer: 0.15
+  defensive_n50_share: 0.35
+cross_sectional:
+  n_stocks: 30
+  rank_exit_buffer: 55
+  mom_lookback: 252
+  mom_skip: 21
+  vol_lookback: 126
+  max_stock_weight: 0.06
+  rebal_every_n_months: 1
+execution_india_fy27:
+  initial_capital_inr: 10000000
+  slippage_base_bps: 15.0
+  slippage_amihud_slope_bps: 15.0
+  tail_breadth_cutoff: 0.25
+  tail_slippage_mult: 2.0
+  stcg_rate: 0.208
+  ltcg_rate: 0.13
+  ltcg_exemption_inr: 125000.0

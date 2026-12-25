@@ -1,0 +1,5 @@
+,CAGR_%,Vol_%,Sharpe,dSR_vs_BH,LW_p,MaxDD_%,Calmar,Alpha_%,Alpha_t,dCER_Static_bps,HM_t,Turnover_x,PostLiq_CAGR_%
+BuyHold_smallcap250_PIT,14.76,19.35,0.508,0.0,1.0,-66.72,0.221,0.0,0.0,0.0,0.0,0.0,13.64
+Pure_DownVol_Mom_AT,18.5,17.09,0.739,0.231,0.1323,-47.05,0.393,4.71,1.97,394.9,-3.17,2.28,18.33
+v4_FragilityFiltered_1M_AT,15.3,14.24,0.663,0.155,0.3858,-45.67,0.335,3.03,1.27,220.4,-2.48,2.02,15.15
+v4_FragilityFiltered_2M_AT,15.3,14.21,0.664,0.156,0.3682,-44.84,0.341,3.05,1.33,221.8,-2.58,1.77,15.1

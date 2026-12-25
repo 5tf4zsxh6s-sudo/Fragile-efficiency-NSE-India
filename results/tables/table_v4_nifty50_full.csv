@@ -1,0 +1,5 @@
+,CAGR_%,Vol_%,Sharpe,dSR_vs_BH,LW_p,MaxDD_%,Calmar,Alpha_%,Alpha_t,dCER_Static_bps,HM_t,Turnover_x,PostLiq_CAGR_%
+BuyHold_nifty50_PIT,9.53,19.47,0.267,0.0,1.0,-62.75,0.152,0.0,0.0,0.0,0.0,0.0,8.68
+Pure_DownVol_Mom_AT,12.47,19.05,0.407,0.141,0.296,-44.54,0.28,3.1,1.27,268.2,1.04,1.03,12.47
+v4_FragilityFiltered_1M_AT,9.18,16.88,0.26,-0.007,0.9667,-42.9,0.214,0.42,0.16,-11.1,0.53,0.74,9.1
+v4_FragilityFiltered_2M_AT,8.27,16.95,0.211,-0.056,0.717,-42.69,0.194,-0.44,-0.17,-94.7,0.51,0.68,8.12

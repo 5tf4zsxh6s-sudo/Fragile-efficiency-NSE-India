@@ -1,0 +1,7 @@
+Predictor,Fwd21D_Return_beta,Fwd21D_Return_t,Fwd21D_DownVol_beta,Fwd21D_DownVol_t,Fwd21D_MomMinusDef_beta,Fwd21D_MomMinusDef_t
+z_down_vol,0.78,1.81,1.85,2.66,-0.07,-0.39
+breadth_smooth,-0.35,-0.85,-0.73,-1.7,0.15,0.79
+z_amihud,0.1,0.22,1.63,2.71,-0.2,-1.01
+z_ar,0.73,1.81,0.84,1.55,-0.02,-0.09
+H_down_tstat,0.18,0.42,0.03,0.05,-0.05,-0.23
+z_deliv_sell,-0.16,-0.32,2.34,2.75,-0.13,-0.77

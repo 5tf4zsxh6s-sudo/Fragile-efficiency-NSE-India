@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fragile-efficiency-v3"
+version = "3.2.0"
+description = "Institutional Behavioral Fragility, Macro Tail-Brake & Cross-Sectional Factor Engine for Indian Equities"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
